@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2013595242782136"
-     crossorigin="anonymous"></script>
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BRSMAYKA GAMING - Supreme Mouse Trail Edition</title>
+    <meta name="description" content="Play free browser mini-games at BRSMAYKA GAMING: XO AI, Math, Memory, Ghost Catch, Tap, Color, Reaction, Fast Click, Survival Arena and Block Builder.">
+    <meta name="robots" content="index,follow">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="canonical" href="https://brsmayka.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BRSMAYKA GAMING — Free Browser Mini-Games">
+    <meta property="og:description" content="A collection of free mini-games you can play in your browser.">
+    <meta property="og:url" content="https://brsmayka.github.io/">
+    <title>BRSMAYKA GAMING | Free Browser Mini-Games</title>
     <style>
         :root { 
             --primary: #00ffcc; 
@@ -78,9 +84,25 @@
         .share-container { margin: 25px auto; padding: 15px; background: rgba(255, 255, 255, 0.03); border-radius: 15px; max-width: 400px; border: 1px solid #222; }
         .share-btn { display: inline-block; margin: 5px; padding: 8px 12px; border-radius: 8px; text-decoration: none; color: white; font-weight: bold; font-size: 12px; }
         .wa { background: #25D366; } .fb { background: #1877F2; } .tw-x { background: #000; border: 1px solid #444; }
+
+        .site-nav { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:18px auto 26px; }
+        .site-nav a, .footer-links a { color:var(--primary); text-decoration:none; border:1px solid #24594f; border-radius:20px; padding:8px 14px; font-size:14px; }
+        .site-nav a:hover, .footer-links a:hover { background:rgba(0,255,204,.12); border-color:var(--primary); }
+        .info-section { max-width:900px; margin:34px auto; padding:22px; background:#101414; border:1px solid #23443e; border-radius:16px; text-align:left; line-height:1.7; }
+        .info-section h2, .info-section h3 { color:var(--primary); }
+        .game-guide { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:18px; }
+        .guide-item { background:#151b1a; border:1px solid #293b37; border-radius:12px; padding:14px; }
+        .guide-item h3 { margin:0 0 6px; font-size:16px; }
+        .guide-item p { color:#ccc; margin:0; font-size:14px; }
+        .footer-links { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:18px auto; }
+        a:focus-visible, button:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+        @media(max-width:600px) { body { padding:12px; } .brand-name { font-size:2rem; } .info-section { padding:16px; } }
+
     </style>
 </head>
 <body onload="loadGlobalScore()">
+
+    <noscript><p style="background:#331;color:white;padding:12px;">Please enable JavaScript to play the games on this site.</p></noscript>
 
     <div id="splash-screen">
         <h1 class="brand-name">BRSMAYKA OS</h1>
@@ -90,13 +112,7 @@
     <div id="persistent-score">Points: <span id="total-points">0</span></div>
     
     <h1 class="brand-name">BRSMAYKA GAMING</h1>
-
-    <div style="margin: 15px 0;">
-        <div id="sfcj1hadcun8xqdfhbzttteef2bq7wl376p"></div>
-        <script type="text/javascript" src="https://counter1.optistats.ovh/private/counter.js?c=j1hadcun8xqdfhbzttteef2bq7wl376p&down=async" async></script>
-    </div>
-
-    <div class="container">
+<div class="container">
         <div class="game-card" onclick="start('xo')">🤖 <h3>XO AI</h3></div>
         <div class="game-card" onclick="start('math')">➗ <h3>Math</h3></div>
         <div class="game-card" onclick="start('mem')">🧠 <h3>Memory</h3></div>
@@ -106,41 +122,58 @@
         <div class="game-card" onclick="start('react')">⏱️ <h3>React</h3></div>
         <div class="game-card" onclick="start('fastclick')">🎯 <h3>Fast Click</h3></div>
         
-        <div class="game-card ff-card" onclick="start('freefire')">🔥 <h3>Free Fire</h3></div>
-        <div class="game-card mc-card" onclick="start('minecraft')">⛏️ <h3>Minecraft</h3></div>
+        <div class="game-card ff-card" onclick="start('freefire')">🔥 <h3>Survival Arena</h3></div>
+        <div class="game-card mc-card" onclick="start('minecraft')">⛏️ <h3>Block Builder</h3></div>
     </div>
+
+
+    <section id="game-guide" class="info-section">
+        <h2>Welcome to BRSMAYKA GAMING</h2>
+        <p>BRSMAYKA GAMING is a small browser-game project built for quick, casual play. The games run directly in your browser, so you do not need to install a separate game application. Choose a game, read its instructions, and try to improve your score.</p>
+        <h2>Game guide</h2>
+        <div class="game-guide">
+            <article class="guide-item"><h3>XO AI</h3><p>Play the classic three-in-a-row game against a computer opponent. Choose a difficulty and try to complete a line before the AI does.</p></article>
+            <article class="guide-item"><h3>Math Challenge</h3><p>Solve a short addition question by selecting the correct answer before the timer runs out. It is a quick way to practise mental arithmetic.</p></article>
+            <article class="guide-item"><h3>Memory</h3><p>Test your memory by matching pairs of symbols. Pay attention to the positions you have already revealed.</p></article>
+            <article class="guide-item"><h3>Ghost Catch</h3><p>Find and click the moving ghost repeatedly to complete the challenge. The target changes position as you play.</p></article>
+            <article class="guide-item"><h3>Tap Challenge</h3><p>Tap the on-screen button to build your score. Try to finish the required number of taps before time expires.</p></article>
+            <article class="guide-item"><h3>Color Match</h3><p>Compare the displayed colour with the word and decide whether they match. Read carefully before choosing yes or no.</p></article>
+            <article class="guide-item"><h3>Reaction Test</h3><p>Wait for the signal to change, then tap. Reacting too early ends the round, so timing matters.</p></article>
+            <article class="guide-item"><h3>Fast Click</h3><p>Click the target as it moves around the play area and reach the required number of hits.</p></article>
+            <article class="guide-item"><h3>Survival Arena</h3><p>A simple, original arcade-style survival mini-game. Move around the arena, watch the status bars, and use the on-screen controls to play.</p></article>
+            <article class="guide-item"><h3>Block Builder</h3><p>Explore a small block-building sandbox. Move with the arrow keys, select a block type, and click the world to place or remove blocks.</p></article>
+        </div>
+        <h2>How to play</h2>
+        <ol>
+            <li>Press <strong>ENTER SYSTEM</strong> to open the game menu.</li>
+            <li>Select any game card to open that mini-game.</li>
+            <li>Follow the instructions shown inside the game window.</li>
+            <li>Your points are stored locally in your browser on this device.</li>
+        </ol>
+        <p><strong>Note:</strong> BRSMAYKA GAMING is an independent fan-made browser project. It is not affiliated with, endorsed by, or sponsored by any third-party game publisher or brand.</p>
+    </section>
 
     <footer>
         <div class="share-container">
-            <div style="font-size: 11px; color: #666; margin-bottom: 8px;">SHARE BRSMAYKA GAMING</div>
-            <p style="font-size:12px; color:#aaa; margin:0 0 12px;">شارك الموقع مع أصدقائك عبر المنصة التي تفضلها</p>
-
+            <div style="font-size:11px;color:#aaa;margin-bottom:8px;">SHARE BRSMAYKA GAMING</div>
+            <p style="font-size:12px;color:#aaa;margin:0 0 12px;">شارك الموقع مع أصدقائك عبر المنصة التي تفضلها</p>
             <button type="button" class="share-btn" style="background:#00a884;" onclick="shareNative()">مشاركة مباشرة</button>
             <a href="https://api.whatsapp.com/send?text=Play%20BRSMAYKA%20GAMING!%20https%3A%2F%2Fbrsmayka.github.io" target="_blank" rel="noopener noreferrer" class="share-btn wa">WhatsApp</a>
             <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbrsmayka.github.io" target="_blank" rel="noopener noreferrer" class="share-btn fb">Facebook</a>
-            <a href="https://www.facebook.com/dialog/send?link=https%3A%2F%2Fbrsmayka.github.io&app_id=966242223397117&redirect_uri=https%3A%2F%2Fbrsmayka.github.io" target="_blank" rel="noopener noreferrer" class="share-btn" style="background:#0866ff;">Messenger</a>
             <a href="https://t.me/share/url?url=https%3A%2F%2Fbrsmayka.github.io&text=Play%20BRSMAYKA%20GAMING!" target="_blank" rel="noopener noreferrer" class="share-btn" style="background:#229ed9;">Telegram</a>
             <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fbrsmayka.github.io&text=Play%20BRSMAYKA%20GAMING!" target="_blank" rel="noopener noreferrer" class="share-btn tw-x">X</a>
-            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbrsmayka.github.io" target="_blank" rel="noopener noreferrer" class="share-btn" style="background:#0a66c2;">LinkedIn</a>
-            <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fbrsmayka.github.io&title=BRSMAYKA%20GAMING" target="_blank" rel="noopener noreferrer" class="share-btn" style="background:#ff4500;">Reddit</a>
-            <a href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fbrsmayka.github.io&description=BRSMAYKA%20GAMING" target="_blank" rel="noopener noreferrer" class="share-btn" style="background:#bd081c;">Pinterest</a>
             <a href="mailto:?subject=BRSMAYKA%20GAMING&body=Play%20now:%20https%3A%2F%2Fbrsmayka.github.io" class="share-btn" style="background:#555;">Email</a>
-            <a href="sms:?&body=Play%20BRSMAYKA%20GAMING%20https%3A%2F%2Fbrsmayka.github.io" class="share-btn" style="background:#444;">SMS</a>
-            <button type="button" class="share-btn" style="background:#333; border:1px solid #666;" onclick="copyShareLink()">نسخ الرابط</button>
-            <p id="share-feedback" aria-live="polite" style="font-size:12px; color:var(--accent-green); min-height:16px; margin:8px 0 0;"></p>
+            <button type="button" class="share-btn" style="background:#333;border:1px solid #666;" onclick="copyShareLink()">نسخ الرابط</button>
+            <p id="share-feedback" aria-live="polite" style="font-size:12px;color:var(--accent-green);min-height:16px;margin:8px 0 0;"></p>
         </div>
-        <div style="margin-bottom: 15px;">
-            <a onclick="document.getElementById('privacyModal').style.display='flex'" style="color:var(--primary); cursor:pointer; font-weight:bold; border:1px solid var(--primary); padding:5px 15px; border-radius:20px; font-size:13px;">Privacy Policy</a>
-        </div>
-        <div style="color: #888; font-size: 14px;">Location: <span style="color: #fff; font-weight: bold;">Morocco 🇲🇦</span></div>
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </nav>
+        <p style="color:#888;font-size:13px;">Independent browser mini-game project · Morocco</p>
+        <p style="color:#666;font-size:12px;">Game points are saved locally in your browser. No account is required.</p>
     </footer>
-
-    <div id="privacyModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:50000; align-items:center; justify-content:center;">
-        <div style="background:#111; padding:30px; border-radius:20px; border:1px solid var(--primary); text-align:center; max-width:300px;">
-            <p>Your game points are saved in your browser.</p>
-            <button class="btn" onclick="document.getElementById('privacyModal').style.display='none'" style="width:100px">CLOSE</button>
-        </div>
-    </div>
 
     <div id="gameModal" class="modal">
         <div id="game-box" class="modal-content">
